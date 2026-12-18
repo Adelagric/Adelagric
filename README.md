@@ -3,7 +3,7 @@
 I write Rust and hunt silent failures: the kind where a program returns a plausible answer and nothing tells you it's wrong.
 
 <!-- stats:start -->
-**57 merged pull requests** upstream, in 12 projects. vivacity: 23 stars, 3476 downloads on crates.io. One of my projects ships inside someone else's product.
+**57 merged pull requests** upstream, in 12 projects. vivacity: 23 stars, 3499 downloads on crates.io. One of my projects ships inside someone else's product.
 <!-- stats:end -->
 
 ## Building
